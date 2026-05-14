@@ -1,4 +1,4 @@
-# Chain-of-Zoom
+# Chain-of-Zoom in Remote Sensing
 
 Chain-of-Zoom is a project for image super-resolution using Stable Diffusion 3 (SD3) and Vision-Language Models (VLM) for generating prompts. It supports recursive multi-scale upscaling to enhance image quality progressively.
 
