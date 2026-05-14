@@ -101,7 +101,7 @@ If using GPU, replace `--mixed_precision fp32` with `--mixed_precision fp16`.
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.10
 - PyTorch
 - Transformers
 - Diffusers
