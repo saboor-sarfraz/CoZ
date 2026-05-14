@@ -107,10 +107,6 @@ If using GPU, replace `--mixed_precision fp32` with `--mixed_precision fp16`.
 - Diffusers
 - Other dependencies listed in `requirements.txt`
 
-## License
-
-This project is licensed under the MIT License. See `LICENSE` for details.
-
 ## Acknowledgments
 
 Based on the original Chain-of-Zoom repository: https://github.com/bryanswkim/Chain-of-Zoom.git. Special thanks to the contributors of Stable Diffusion 3, Qwen VLM, and related models.
