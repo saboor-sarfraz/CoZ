@@ -1,0 +1,10 @@
+SentinalDataset/ALSACE_113_2019-06-12_32ULU_b2b3b4b8_05m.tiff
+SentinalDataset/ALSACE_114_2019-06-18_32ULU_b2b3b4b8_05m.tiff
+SentinalDataset/ALSACE_115_2019-06-24_32ULU_b2b3b4b8_05m.tiff
+SentinalDataset/ALSACE_116_2019-07-01_32ULU_b2b3b4b8_05m.tiff
+SentinalDataset/ALSACE_117_2019-07-08_32ULU_b2b3b4b8_05m.tiff
+SentinalDataset/ALSACE_118_2019-07-15_32ULU_b2b3b4b8_05m.tiff
+SentinalDataset/ALSACE_119_2019-07-22_32ULU_b2b3b4b8_05m.tiff
+SentinalDataset/ALSACE_120_2019-07-29_32ULU_b2b3b4b8_05m.tiff
+SentinalDataset/ALSACE_121_2019-08-05_32ULU_b2b3b4b8_05m.tiff
+SentinalDataset/ALSACE_122_2019-08-12_32ULU_b2b3b4b8_05m.tiff
