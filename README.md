@@ -2,7 +2,7 @@
 
 Chain-of-Zoom is a project for image super-resolution using Stable Diffusion 3 (SD3) and Vision-Language Models (VLM) for generating prompts. It supports recursive multi-scale upscaling to enhance image quality progressively.
 
-Based on the original repository: [https://github.com/bryanswkim/Chain-of-Zoom.git](https://github.com/bryanswkim/Chain-of-Zoom)
+Based on the original repository: [Chain-of-Zoom](https://github.com/bryanswkim/Chain-of-Zoom)
 
 ## Install dependencies:
    ```bash
@@ -109,4 +109,4 @@ If using GPU, replace `--mixed_precision fp32` with `--mixed_precision fp16`.
 
 ## Acknowledgments
 
-Based on the original Chain-of-Zoom repository: [https://github.com/bryanswkim/Chain-of-Zoom.git](https://github.com/bryanswkim/Chain-of-Zoom)
+Based on the original Chain-of-Zoom repository: [Chain-of-Zoom](https://github.com/bryanswkim/Chain-of-Zoom)
